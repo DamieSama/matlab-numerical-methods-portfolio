@@ -1,3 +1,3 @@
-# Dataset status
+# Dataset note
 
-The private course archive contained no separate machine-readable dataset for these numerical-methods scripts. Exercise parameters and values are recorded in the two answer reports. No artificial dataset has been generated.
+The original coursework archive contained no separate machine-readable dataset; the answer reports carry the exercise parameters. `synthetic_demo_cases.csv` is a small, explicitly fictional input catalogue added for this portfolio copy. It is not part of the submitted assignments and was not used to create their answer reports.

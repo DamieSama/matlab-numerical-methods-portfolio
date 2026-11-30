@@ -1,0 +1,6 @@
+case_id,method,problem_definition,parameters,synthetic_example
+demo-root-01,bisection,x^3 - x - 2,"interval=[1,2]; tolerance=1e-6",TRUE
+demo-root-02,newton-raphson,x^2 - 2,initial_guess=1.5; tolerance=1e-6,TRUE
+demo-system-01,gaussian-elimination,A*x=b,"A=[[3,1],[-1,2]]; b=[9,8]",TRUE
+demo-integration-01,trapezoidal-rule,f(x)=sin(x),a=0; b=pi; subintervals=100,TRUE
+demo-eigen-01,power-iteration,"A=[[2,1],[1,2]]","initial_vector=[1,0]; iterations=20",TRUE

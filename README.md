@@ -6,6 +6,6 @@ A source-focused collection of nine individual MATLAB scripts covering root find
 
 - The nine `A1_*.m` scripts contain the individual implementations.
 - `reports/assignment-1-answers.pdf` and `reports/assignment-2-answers.pdf` are the individual answer reports with institutional cover pages removed.
-- No separate dataset file existed in the source archive; exercise parameters and values appear in the answer reports.
+- `data/synthetic_demo_cases.csv` contains clearly labeled fictional numerical problem inputs. It was not used in the historical coursework or reports.
 
-The scripts and numeric answers are historical coursework evidence and were not rerun here. No project-wide license is asserted for course materials.
+The source archive contained no standalone original dataset; exercise inputs are recorded in the answer reports. The scripts and historical answers were not rerun here. No project-wide license is asserted for course materials.
